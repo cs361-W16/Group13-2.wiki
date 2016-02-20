@@ -7,5 +7,13 @@ Conversation:
    2.   Each Suit consists of 1-7, Jack, Knight, and King. The "Ace" is 1, and is low. 
 * -The game logic (such as remove and move) should work for both decks. 
 
-Confirmation: When all of our test pass, we can verify differences between the decks on the model end, and there is a superclass for general Decks. 
+Confirmation: 
+* When all of our TDD test pass
+* We can verify differences between the decks on the model end
+    1. IE: We have different decks implemented in the model for the Spanish and English choices
+* There is a superclass for general Decks
+* The game class controls the general Deck class
+   1. Calls the correct child of the general deck
+   1. Applies the correct deck, suit, and numerical value
+* The game can be instantiated with either a Spanish or English version 
 
